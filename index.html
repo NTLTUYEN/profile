@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Thị Lệ Tuyên — Hồ Sơ Cá Nhân</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">LT</span>
+        <span class="brand-name">Lệ Tuyên</span>
+      </a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        Menu
+      </button>
+
+      <nav id="primaryNav" class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#du-an">Học tập</a>
+        <a href="#tao-mau">Tạo màu</a>
+        <a href="#loi-chuc">Gửi lời chúc</a>
+        <a href="#ket-noi">Kết nối</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- Khu vực giới thiệu chính -->
+    <section id="gioi-thieu" class="card hero-card">
+      <div class="hero-layout">
+        <div class="avatar-frame">
+          <img
+            src="https://api.dicebear.com/7.x/avataaars/svg?seed=VNUF2"
+            alt="Ảnh đại diện của Nguyễn Thị Lệ Tuyên"
+            class="avatar-img"
+            width="104"
+            height="104"
+          />
+        </div>
+
+        <div class="hero-info">
+          <p class="eyebrow">Hồ sơ cá nhân · Đồng Nai, Việt Nam</p>
+          <h1>Nguyễn Thị Lệ Tuyên</h1>
+          <p class="subtitle">Sinh viên tại Phân hiệu Trường Đại học Lâm nghiệp (VNUF2)</p>
+          <p class="bio">
+            Mình đang từng bước học xây dựng giao diện web bằng HTML, CSS, JavaScript thuần
+            cùng các kỹ năng tin học văn phòng để phục vụ học tập và công việc thực tế.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://vnuf2.edu.vn"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Trang trường VNUF2
+            </a>
+            <a href="#ky-nang" class="btn btn-outline">Xem kỹ năng</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lưới thẻ thông tin tóm tắt -->
+      <div class="highlights-grid">
+        <article class="highlight-item">
+          <span class="highlight-label">Đơn vị học tập</span>
+          <strong class="highlight-value">VNUF2 — Đồng Nai</strong>
+        </article>
+        <article class="highlight-item">
+          <span class="highlight-label">Định hướng hiện tại</span>
+          <strong class="highlight-value">Web cơ bản &amp; Tin học</strong>
+        </article>
+        <article class="highlight-item">
+          <span class="highlight-label">Mục tiêu</span>
+          <strong class="highlight-value">Hoàn thiện Portfolio GitHub Pages</strong>
+        </article>
+      </div>
+    </section>
+
+    <!-- Khu vực kỹ năng với bộ lọc đơn giản -->
+    <section id="ky-nang" class="card section-card">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Năng lực rèn luyện</p>
+          <h2>Kỹ năng &amp; Công cụ</h2>
+        </div>
+
+        <div class="filter-group" role="group" aria-label="Lọc nhóm kỹ năng">
+          <button type="button" class="filter-btn is-active" data-filter="all">Tất cả</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="office">Văn phòng</button>
+        </div>
+      </div>
+
+      <div id="skillsGrid" class="cards-grid">
+        <article class="info-card" data-category="web">
+          <span class="card-tag">Web</span>
+          <h3>HTML5 ngữ nghĩa</h3>
+          <p>Tổ chức bố cục rõ ràng bằng header, main, section, article và form chuẩn.</p>
+        </article>
+
+        <article class="info-card" data-category="web">
+          <span class="card-tag">Web</span>
+          <h3>CSS Flexbox &amp; Grid</h3>
+          <p>Dàn trang đa cột linh hoạt, dùng biến :root và media query cho điện thoại.</p>
+        </article>
+
+        <article class="info-card" data-category="web">
+          <span class="card-tag">Web</span>
+          <h3>JavaScript cơ bản</h3>
+          <p>Xử lý sự kiện DOM, lọc nội dung và kiểm tra dữ liệu đầu vào ngay trên giao diện.</p>
+        </article>
+
+        <article class="info-card" data-category="office">
+          <span class="card-tag">Văn phòng</span>
+          <h3>Microsoft Excel</h3>
+          <p>Tổng hợp số liệu, lập bảng tính quản lý chi tiêu và bài tập thực hành hàm cơ bản.</p>
+        </article>
+
+        <article class="info-card" data-category="office">
+          <span class="card-tag">Văn phòng</span>
+          <h3>PowerPoint &amp; Thuyết trình</h3>
+          <p>Trình bày nội dung học phần mạch lạc, dễ theo dõi khi báo cáo trên lớp.</p>
+        </article>
+
+        <article class="info-card" data-category="web">
+          <span class="card-tag">Web</span>
+          <h3>Git &amp; GitHub Pages</h3>
+          <p>Quản lý phiên bản mã nguồn và xuất bản trang web tĩnh miễn phí.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Khu vực dự án / hoạt động học tập -->
+    <section id="du-an" class="card section-card">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Quá trình thực hành</p>
+          <h2>Sản phẩm &amp; Hoạt động</h2>
+        </div>
+      </div>
+
+      <div class="cards-grid two-cols">
+        <article class="info-card">
+          <span class="card-tag">Đang thực hiện</span>
+          <h3>Trang web hồ sơ cá nhân</h3>
+          <p>
+            Xây dựng bằng HTML5, CSS3 và Vanilla JS thuần, tách gọn 3 tệp để triển khai
+            trực tiếp lên GitHub Pages.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-tag">Học phần</span>
+          <h3>Bộ bài tập Excel &amp; Thuyết trình</h3>
+          <p>
+            Thực hành tổng hợp dữ liệu bảng tính, lập thời khóa biểu và chuẩn bị slide
+            báo cáo môn học tại trường.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Khu vực form tạo màu cho trang -->
+    <section id="tao-mau" class="card section-card">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Tùy biến giao diện</p>
+          <h2>Tạo màu cho trang</h2>
+        </div>
+
+        <div class="preset-group" role="group" aria-label="Bảng màu gợi ý">
+          <button type="button" class="preset-btn is-active" data-preset="forest">Rừng xanh</button>
+          <button type="button" class="preset-btn" data-preset="ocean">Xanh biển</button>
+          <button type="button" class="preset-btn" data-preset="warm">Nắng ấm</button>
+          <button type="button" class="preset-btn" data-preset="dark">Nền tối</button>
+        </div>
+      </div>
+
+      <form id="themeForm" name="themeForm" class="theme-form" novalidate>
+        <div class="theme-grid">
+          <div class="color-field">
+            <label for="primaryColor">Màu chủ đạo</label>
+            <div class="color-input-wrap">
+              <input type="color" id="primaryColor" name="primaryColor" value="#1f4e3d" />
+              <input type="text" id="primaryColorHex" name="primaryColorHex" value="#1f4e3d" maxlength="7" aria-label="Mã hex màu chủ đạo" />
+            </div>
+          </div>
+
+          <div class="color-field">
+            <label for="accentColor">Màu nhấn</label>
+            <div class="color-input-wrap">
+              <input type="color" id="accentColor" name="accentColor" value="#b45309" />
+              <input type="text" id="accentColorHex" name="accentColorHex" value="#b45309" maxlength="7" aria-label="Mã hex màu nhấn" />
+            </div>
+          </div>
+
+          <div class="color-field">
+            <label for="pageBgColor">Màu nền trang</label>
+            <div class="color-input-wrap">
+              <input type="color" id="pageBgColor" name="pageBgColor" value="#f4f6f0" />
+              <input type="text" id="pageBgColorHex" name="pageBgColorHex" value="#f4f6f0" maxlength="7" aria-label="Mã hex màu nền trang" />
+            </div>
+          </div>
+
+          <div class="color-field">
+            <label for="surfaceBgColor">Màu nền thẻ</label>
+            <div class="color-input-wrap">
+              <input type="color" id="surfaceBgColor" name="surfaceBgColor" value="#ffffff" />
+              <input type="text" id="surfaceBgColorHex" name="surfaceBgColorHex" value="#ffffff" maxlength="7" aria-label="Mã hex màu nền thẻ" />
+            </div>
+          </div>
+
+          <div class="color-field">
+            <label for="textColor">Màu chữ chính</label>
+            <div class="color-input-wrap">
+              <input type="color" id="textColor" name="textColor" value="#18261f" />
+              <input type="text" id="textColorHex" name="textColorHex" value="#18261f" maxlength="7" aria-label="Mã hex màu chữ chính" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Áp dụng &amp; Lưu màu</button>
+          <button type="button" id="resetThemeBtn" class="btn btn-outline">Đặt lại mặc định</button>
+        </div>
+
+        <div id="themeStatus" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <!-- Khu vực form gửi lời chúc -->
+    <section id="loi-chuc" class="card section-card">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Lưu bút bạn bè</p>
+          <h2>Gửi lời chúc</h2>
+        </div>
+      </div>
+
+      <form id="wishForm" name="wishForm" class="wish-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="senderName">Tên của bạn <span class="required-mark">*</span></label>
+            <input
+              type="text"
+              id="senderName"
+              name="senderName"
+              placeholder="Ví dụ: Minh Anh"
+              autocomplete="name"
+              required
+            />
+            <span id="senderNameError" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="senderRelation">Bạn là ai? (tùy chọn)</label>
+            <input
+              type="text"
+              id="senderRelation"
+              name="senderRelation"
+              placeholder="Ví dụ: Bạn cùng lớp VNUF2"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="wishMessage">Lời chúc của bạn <span class="required-mark">*</span></label>
+          <textarea
+            id="wishMessage"
+            name="wishMessage"
+            rows="4"
+            placeholder="Viết vài dòng nhắn gửi hoặc lời chúc của bạn tại đây..."
+            required
+          ></textarea>
+          <span id="wishMessageError" class="field-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" id="wishSubmitBtn" class="btn btn-primary">
+            Gửi lời chúc
+          </button>
+        </div>
+
+        <div id="wishStatus" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <!-- Khu vực kết nối -->
+    <section id="ket-noi" class="card section-card connect-card">
+      <div class="connect-content">
+        <div>
+          <p class="section-kicker">Thông tin liên kết</p>
+          <h2>Kết nối &amp; Trao đổi học tập</h2>
+          <p class="connect-desc">
+            Trang web sẽ tiếp tục được mở rộng thêm biểu mẫu liên hệ lưu dữ liệu về Google Sheets
+            ở bước tiếp theo.
+          </p>
+        </div>
+
+        <div class="connect-actions">
+          <button type="button" id="copyInfoBtn" class="btn btn-primary">
+            Sao chép giới thiệu ngắn
+          </button>
+          <a href="#top" class="btn btn-outline">Về đầu trang</a>
+        </div>
+      </div>
+
+      <p id="copyFeedback" class="status-text" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Nguyễn Thị Lệ Tuyên · VNUF2</span>
+      <span><span id="currentYear">2026</span> · HTML5, CSS3 &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
